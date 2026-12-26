@@ -1,6 +1,6 @@
 ---
 title: Villa Altagracia
 url: /villa-altagracia/
-latitude: 18.671
-longitude: -70.174
+latitude: 18.683
+longitude: -70.18
 ---
